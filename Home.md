@@ -1,22 +1,21 @@
-Credit Recommendation Service
+# Credit Recommendation Service
 
-Краткое описание проекта
+## Краткое описание проекта
 
 Проект представляет собой сервис персонализированных рекомендаций банковских продуктов для клиентов банка «Стар».  
 Сервис анализирует транзакции пользователей и выдает рекомендации по продуктам банка (депозитные счета, инвестиции, кредиты и т.д.) через REST API и Telegram-бота.
 
-Стек технологий: Java 17, Spring Boot, JDBC / JdbcTemplate, H2 Embedded Database, Maven, JUnit, Mockito.  
-Команда: командный проект.
+**Стек технологий:** Java 17, Spring Boot, JDBC / JdbcTemplate, H2 Embedded Database, Maven, JUnit, Mockito.  
+**Команда:** командный проект.
 
 Проект реализует MVP системы рекомендаций, учитывая статические и динамические правила продуктов. Правила проверяются на основе данных о пользователях, их транзакциях и продуктах банка.
 
 ---
 
-Навигация по Wiki
+### Навигация по Wiki
 
 - [Требования (Requirements.md)](Requirements.md)
 - [Таблица трейсинга требований (Traceability.md)](Traceability.md)
 - [Архитектура (Architecture.md)](Architecture.md)
 - [REST API (REST_API.md)](REST_API.md)
 - [Развертывание (Deployment.md)](Deployment.md)
-
