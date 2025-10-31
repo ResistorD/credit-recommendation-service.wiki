@@ -25,3 +25,9 @@ java -jar target/credit-recommendation-0.0.1-SNAPSHOT.jar
 ```
 
 Приложение будет доступно по адресу `http://localhost:<SERVER_PORT>/`.
+
+Swagger UI:
+http://localhost:8080/swagger-ui
+
+Примечание:
+Встроенная база данных H2 создаётся автоматически при первом запуске.
